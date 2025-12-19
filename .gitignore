@@ -1,0 +1,31 @@
+# Jenkins
+jenkins_home/
+*.log
+
+# Environment variables
+.env
+
+# Agent directories (user-specific)
+agents/*/run-agent.*
+agents/*/agent.jar
+agents/*/agent-config.txt
+
+# OS-specific
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
+
+
+

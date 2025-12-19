@@ -1,0 +1,27 @@
+# Jenkins Plugins
+# This file is used to pre-install plugins when Jenkins starts
+# Place this file in jenkins_home/plugins.txt or use with jenkins-plugin-cli
+
+# Core plugins
+github:latest
+nodejs:latest
+workflow-aggregator:latest
+blueocean:latest
+github-release:latest
+
+# Pipeline support
+pipeline-stage-view:latest
+pipeline-github:latest
+
+# Git support
+git:latest
+git-client:latest
+
+# Build tools
+npm:latest
+
+# UI enhancements
+simple-theme-plugin:latest
+
+
+
